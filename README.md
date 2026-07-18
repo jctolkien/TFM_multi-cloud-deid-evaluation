@@ -55,6 +55,7 @@ Instrucciones completas (incluida la evaluación contra las APIs reales) en [`do
 - [`benchmark/baseline_scores.md`](benchmark/baseline_scores.md) — resultados de referencia de Azure/AWS/Google sobre el corpus completo.
 - [`benchmark/metodologia_evaluacion.md`](benchmark/metodologia_evaluacion.md) — trazabilidad completa de un fragmento, de `corpus.tsv` a la métrica final.
 - [`docs/CUMPLIMIENTO_TERMINOS_SERVICIO.md`](docs/CUMPLIMIENTO_TERMINOS_SERVICIO.md) *(ES/EN)* — verificación de que publicar estos resultados no entra en conflicto con los Términos de Servicio de AWS, Azure y Google Cloud.
+- [`docs/PUBLICACION_GITHUB.md`](docs/PUBLICACION_GITHUB.md) — cómo se publicó este repositorio y cómo subir actualizaciones futuras.
 
 ## Licencia
 
