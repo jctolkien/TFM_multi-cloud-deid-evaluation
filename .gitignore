@@ -25,3 +25,6 @@ sim_*/
 Thumbs.db
 .vscode/
 .idea/
+
+# Notas de referencia solo locales (no se publican en GitHub)
+docs/PUBLICACION_GITHUB.md
