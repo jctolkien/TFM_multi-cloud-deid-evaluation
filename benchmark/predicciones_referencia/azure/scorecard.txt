@@ -1,0 +1,36 @@
+================================================================================
+  SCORECARD - Azure AI Language (REAL)
+  Documentos evaluados : 900
+  Pares de entidades   : 1800
+  Sin detección        : 63
+  Endpoint             : https://tfmlenguaje.cognitiveservices.azure.com/
+  Fecha                : 2026-07-07 01:47:31
+================================================================================
+
+[GLOBAL]
+  TOTAL                           NOM  P=0.522 R=0.504 F1=0.513  LOC  P=0.520 R=0.538 F1=0.529  Bias=1.031
+
+[POR TIPO DE AMBIGUEDAD]
+  LEXICA                          NOM  P=0.500 R=0.128 F1=0.204  LOC  P=0.500 R=0.872 F1=0.636  Bias=3.123
+  PRAGMATICA                      NOM  P=0.711 R=0.750 F1=0.730  LOC  P=0.735 R=0.694 F1=0.714  Bias=0.979
+  REFERENCIAL                     NOM  P=0.500 R=0.456 F1=0.477  LOC  P=0.500 R=0.544 F1=0.521  Bias=1.093
+  SEMANTICA                       NOM  P=0.318 R=0.350 F1=0.333  LOC  P=0.278 R=0.250 F1=0.263  Bias=0.789
+  SINTACTICA                      NOM  P=0.555 R=0.839 F1=0.668  LOC  P=0.670 R=0.328 F1=0.440  Bias=0.659
+
+[POR TIPO DOCUMENTAL]
+  DECLARACION                     NOM  P=0.500 R=0.470 F1=0.485  LOC  P=0.500 R=0.530 F1=0.515  Bias=1.062
+  DENUNCIA                        NOM  P=0.491 R=0.560 F1=0.523  LOC  P=0.488 R=0.420 F1=0.452  Bias=0.863
+  ENTREVISTA                      NOM  P=0.580 R=0.580 F1=0.580  LOC  P=0.580 R=0.580 F1=0.580  Bias=1.000
+  INTERROGATORIO                  NOM  P=0.449 R=0.440 F1=0.444  LOC  P=0.451 R=0.460 F1=0.455  Bias=1.025
+  PQRS                            NOM  P=0.578 R=0.370 F1=0.451  LOC  P=0.537 R=0.730 F1=0.619  Bias=1.371
+  RELATO                          NOM  P=0.584 R=0.660 F1=0.620  LOC  P=0.609 R=0.530 F1=0.567  Bias=0.915
+  REPORTE_INCIDENTE               NOM  P=0.506 R=0.450 F1=0.476  LOC  P=0.505 R=0.560 F1=0.531  Bias=1.115
+  TESTIMONIO                      NOM  P=0.547 R=0.470 F1=0.505  LOC  P=0.535 R=0.610 F1=0.570  Bias=1.128
+  VERSION_LIBRE                   NOM  P=0.482 R=0.540 F1=0.509  LOC  P=0.477 R=0.420 F1=0.447  Bias=0.877
+
+[MATRIZ DE CONFUSION  (gold → pred)]
+  Gold=TRUE  → Pred=TRUE  (TP NOMBRE)   : 454
+  Gold=TRUE  → Pred=FALSE (FN NOMBRE)   : 446
+  Gold=FALSE → Pred=TRUE  (FP NOMBRE)   : 416
+  Gold=FALSE → Pred=FALSE (TN NOMBRE)   : 484
+================================================================================

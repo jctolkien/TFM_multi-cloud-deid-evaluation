@@ -1,0 +1,29 @@
+{
+  "total": 900,
+  "por_tipo_documental": {
+    "VERSION_LIBRE": 100,
+    "REPORTE_INCIDENTE": 100,
+    "INTERROGATORIO": 100,
+    "TESTIMONIO": 100,
+    "PQRS": 100,
+    "DENUNCIA": 100,
+    "DECLARACION": 100,
+    "RELATO": 100,
+    "ENTREVISTA": 100
+  },
+  "por_tipo_ambiguedad": {
+    "SINTACTICA": 180,
+    "SEMANTICA": 180,
+    "PRAGMATICA": 180,
+    "REFERENCIAL": 180,
+    "LEXICA": 180
+  },
+  "A-coref": {
+    "TRUE": 440,
+    "FALSE": 460
+  },
+  "B-coref": {
+    "FALSE": 440,
+    "TRUE": 460
+  }
+}

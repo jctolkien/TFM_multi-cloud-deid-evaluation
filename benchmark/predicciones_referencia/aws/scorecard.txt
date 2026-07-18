@@ -1,0 +1,42 @@
+================================================================================
+  SCORECARD - AWS Comprehend (REAL)
+  Documentos evaluados : 900
+  Pares de entidades   : 1800
+  Sin detección        : 88
+  Textos truncados     : 0
+  Region               : us-east-1
+  Fecha                : 2026-07-07 01:46:17
+================================================================================
+
+[GLOBAL]
+  TOTAL                           NOM  P=0.508 R=0.741 F1=0.603  LOC  P=0.522 R=0.282 F1=0.366  Bias=0.608
+
+[POR TIPO DE AMBIGUEDAD]
+  LEXICA                          NOM  P=0.500 R=0.606 F1=0.548  LOC  P=0.500 R=0.394 F1=0.441  Bias=0.805
+  PRAGMATICA                      NOM  P=0.561 R=0.767 F1=0.648  LOC  P=0.632 R=0.400 F1=0.490  Bias=0.756
+  REFERENCIAL                     NOM  P=0.500 R=0.900 F1=0.643  LOC  P=0.500 R=0.100 F1=0.167  Bias=0.259
+  SEMANTICA                       NOM  P=0.453 R=0.622 F1=0.525  LOC  P=0.398 R=0.250 F1=0.307  Bias=0.586
+  SINTACTICA                      NOM  P=0.525 R=0.811 F1=0.638  LOC  P=0.585 R=0.267 F1=0.366  Bias=0.575
+
+[POR TIPO DOCUMENTAL]
+  DECLARACION                     NOM  P=0.500 R=0.710 F1=0.587  LOC  P=0.500 R=0.290 F1=0.367  Bias=0.626
+  DENUNCIA                        NOM  P=0.500 R=0.850 F1=0.630  LOC  P=0.500 R=0.150 F1=0.231  Bias=0.367
+  ENTREVISTA                      NOM  P=0.515 R=0.860 F1=0.644  LOC  P=0.576 R=0.190 F1=0.286  Bias=0.444
+  INTERROGATORIO                  NOM  P=0.471 R=0.650 F1=0.546  LOC  P=0.435 R=0.270 F1=0.333  Bias=0.610
+  PQRS                            NOM  P=0.490 R=0.490 F1=0.490  LOC  P=0.490 R=0.490 F1=0.490  Bias=1.000
+  RELATO                          NOM  P=0.545 R=0.730 F1=0.624  LOC  P=0.591 R=0.390 F1=0.470  Bias=0.753
+  REPORTE_INCIDENTE               NOM  P=0.497 R=0.800 F1=0.613  LOC  P=0.487 R=0.190 F1=0.273  Bias=0.446
+  TESTIMONIO                      NOM  P=0.519 R=0.800 F1=0.630  LOC  P=0.565 R=0.260 F1=0.356  Bias=0.565
+  VERSION_LIBRE                   NOM  P=0.531 R=0.780 F1=0.632  LOC  P=0.585 R=0.310 F1=0.405  Bias=0.642
+
+[MATRIZ DE CONFUSION  (gold → pred)]
+  Gold=TRUE  → Pred=TRUE  (TP NOMBRE)   : 667
+  Gold=TRUE  → Pred=FALSE (FN NOMBRE)   : 233
+  Gold=FALSE → Pred=TRUE  (FP NOMBRE)   : 646
+  Gold=FALSE → Pred=FALSE (TN NOMBRE)   : 254
+
+[NOTA TÉCNICA — OFFSETS]
+  AWS Comprehend retorna BeginOffset/EndOffset como posiciones
+  de codepoints Unicode, compatibles con los campos A-offset/B-offset del TSV.
+  Límite por llamada: 5 000 bytes UTF-8. Textos mayores se truncan.
+================================================================================

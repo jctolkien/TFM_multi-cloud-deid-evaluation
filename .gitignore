@@ -1,0 +1,27 @@
+# Credenciales reales (usar credenciales.example.py como plantilla)
+credenciales.py
+*.json
+!data/resumen.json
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Resultados de ejecuciones locales (se generan al correr los scripts)
+resultados/
+*_real_2*/
+comparativa_*/
+sim_*/
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
